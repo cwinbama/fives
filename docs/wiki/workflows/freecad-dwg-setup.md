@@ -23,3 +23,7 @@ See [source log](../../sources/source-log.md). No third-party viewer, cloud uplo
 Craig requested Kick Off first and then its lateral view. Matched `KICK OFF 119113-A-0318-4-P-8000-R00.dwg` and `KICK OFF - LATERAL VIEW 119113-A-0318-4-P-0002-R00.dwg` in the read-only source directory. Both converted with exit 0 to explicit ignored workspace outputs under `exports/kick-off/`. Converter diagnostics remain nonempty, so visual/annotation fidelity must be reviewed. The separate `GA KICK OFF` drawing was not substituted for the specifically named Kick Off drawing.
 
 Verified import completion: Kick Off 8000 R00 has 3,146 objects; lateral view 0002 R00 has 11,578 objects. Both native FCStd viewing copies are saved in ignored workspace exports; first drawing is active and lateral view is the next document tab. The GUI operation exceeded its caller timeout but task-status readback confirmed successful completion; no retry or restart was performed.
+
+## Title-block text finding
+
+On inspection of Kick Off 8000 R00, the imported FreeCAD document had no text-bearing objects. Its converted DXF retains 83 TEXT, 149 MTEXT, 321 ATTRIB and 57 ATTDEF entities (including block definitions, not all necessarily visible). FreeCAD Draft preference `dxftext` was false. Therefore the geometry-only viewing copy does not establish annotation fidelity; text was not absent from the converted source. Reimport with text enabled and verify block attributes/title block before presentation use. No importer settings changed during this read-only check.
