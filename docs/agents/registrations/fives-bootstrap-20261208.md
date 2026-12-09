@@ -1,0 +1,22 @@
+# Worker registration — local draft
+
+- Registration ID: fives-bootstrap-20261208
+- Stable worker ID: fives-repository-maintainer
+- Display label: repository bootstrap
+- Platform / host: Codex desktop / local Mac
+- Technical chat ID: unavailable from inspected session metadata
+- Parent/requesting registration: none; no delegated workers
+- Repository: git@github.com:cwinbama/fives.git
+- Checkout: GIP/fives, designated primary by Craig's current workspace assignment; initially empty
+- Branch / target: main / initial baseline; no competing local work observed
+- Requester / scope: Craig; FIVES-001 repository initialization and documentation
+- Accountability: Craig-created worker pointed at Uros
+- Reporting route: local draft plus human completion report; external delivery not authorized in this assignment
+- Registration state: draft, not submitted or accepted by Uros
+- Assignment state: bootstrap complete subject to initial commit verification
+- First recorded / last check-in: 2026-12-08T20:43:36-06:00
+- Adoption: [record](../../uros-adoption.md)
+- Reviewed Uros SHA / release: 7056216880fdbedf050667e6f1ca642662f46cf0 / 1.8.0
+- Publication: initial commit and remote SHA to be independently verified in Git; completion report supplies resulting SHA
+- Gaps / follow-up: FIVES-003 registry acceptance; toolchain and furnace requirements remain unverified
+- Replacement / reconciliation: none
