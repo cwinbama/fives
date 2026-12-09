@@ -17,3 +17,9 @@ One camera-detail source drawing (9501, revision R00) converted successfully to 
 ## Sources and follow-up
 
 See [source log](../../sources/source-log.md). No third-party viewer, cloud upload or FreeCAD application upgrade was performed. Native DWG-to-FreeCAD automatic import and the remaining source drawings have not been validated; the tested path was explicit local DWG-to-DXF conversion followed by FreeCAD DXF import.
+
+## Kick Off viewing copies
+
+Craig requested Kick Off first and then its lateral view. Matched `KICK OFF 119113-A-0318-4-P-8000-R00.dwg` and `KICK OFF - LATERAL VIEW 119113-A-0318-4-P-0002-R00.dwg` in the read-only source directory. Both converted with exit 0 to explicit ignored workspace outputs under `exports/kick-off/`. Converter diagnostics remain nonempty, so visual/annotation fidelity must be reviewed. The separate `GA KICK OFF` drawing was not substituted for the specifically named Kick Off drawing.
+
+Verified import completion: Kick Off 8000 R00 has 3,146 objects; lateral view 0002 R00 has 11,578 objects. Both native FCStd viewing copies are saved in ignored workspace exports; first drawing is active and lateral view is the next document tab. The GUI operation exceeded its caller timeout but task-status readback confirmed successful completion; no retry or restart was performed.
