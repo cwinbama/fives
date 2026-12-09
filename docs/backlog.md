@@ -14,3 +14,8 @@
 ## FIVES-003 — Uros registry acceptance (pending)
 - Owner: Craig/Uros. Review the local worker registration and confirm an authorized delivery route and registry acceptance.
 - Evidence: docs/agents/registrations/fives-bootstrap-20261208.md. No outbound message sent.
+
+## FIVES-004 — FreeCAD MCP and DWG setup (complete)
+- Beneficiary: Craig reviewing furnace drawings.
+- Acceptance: compatible MCP add-on, installed/detected local converter, representative drawing opens without writing the source tree.
+- Evidence: [verified setup](wiki/workflows/freecad-dwg-setup.md). Remaining review: annotation/dimension/hatch fidelity and automatic DWG import.

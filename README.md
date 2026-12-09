@@ -16,4 +16,4 @@ Start with [agent guidance](AGENTS.md), [backlog](docs/backlog.md), [workflow](d
 
 Remote: `git@github.com:cwinbama/fives.git`. Initial baseline: `main`; subsequent work uses scoped `codex/` branches.
 
-No furnace models, dimensions or reference drawings have been supplied. Tool installation and a CAD-to-render round trip have not been verified. First agree the audience, furnace identity, references and deliverable format with Craig.
+External furnace drawings are available as read-only references. FreeCAD MCP and a representative local DWG-to-DXF viewing test are verified; see [setup evidence](docs/wiki/workflows/freecad-dwg-setup.md). No presentation model or CAD-to-Blender round trip is verified. Confirm audience, model scope and deliverable format with Craig.

@@ -5,3 +5,4 @@
 - [Sources](../sources/source-log.md)
 - [Wiki log](log.md)
 - [Project adoption](../uros-adoption.md)
+- [FreeCAD MCP and DWG setup](workflows/freecad-dwg-setup.md)

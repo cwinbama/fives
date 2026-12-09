@@ -112,3 +112,7 @@ Read [backlog](docs/backlog.md), [handoff](docs/handoff.md), [security](docs/sec
 Use `codex/<scope>` branches for subsequent meaningful work; review changes before returning to `main`. Preserve native CAD/scene sources intentionally; review large binaries before adding them and decide on Git LFS before large asset ingestion. Do not invent furnace dimensions or represent illustrative geometry as verified engineering. Record units, axes, versions, source revisions and transformations. This repository does not authorize furnace control, engineering certification or device operation.
 
 Registration route: local draft in `docs/agents/registrations/`; Craig relays or authorizes delivery to Uros. Acceptance is pending. No messaging or credential setup is implied.
+
+## External reference directory — read-only
+
+Craig designated the external Google Drive `01_Received` directory and all descendants as read-only on 2026-12-08. Never write, rename, delete, convert in place, save CAD files, create caches or sidecars there. The machine-specific path is in ignored `.local/source-directory.json`. Read approved source files directly; place every retained conversion, CAD model, scene, render and presentation artifact in this Fives workspace. Use explicit output paths when invoking converters. Do not commit customer drawings or derived drawing content without reviewing rights/confidentiality.
